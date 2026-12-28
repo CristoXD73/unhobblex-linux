@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unhobblex-linux"
+version = "0.1.0"
+description = "Native Linux / SteamOS / Proton installer, CLI, live control, and Decky plugin for UnhobbleX"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "UnhobbleX-Linux contributors" }
+]
+
+[project.scripts]
+unhobblex-linux = "unhobblex_linux.app:console_main"
+
+[tool.setuptools.packages.find]
+include = ["unhobblex_linux*"]
