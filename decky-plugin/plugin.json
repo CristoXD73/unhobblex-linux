@@ -1,0 +1,11 @@
+{
+  "name": "UnhobbleX-Linux",
+  "author": "UnhobbleX-Linux Contributors",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["physx", "proton", "performance", "steamos"],
+    "description": "Manage UnhobbleX multithreaded CPU PhysX for legacy Windows games running under Proton on SteamOS and Steam Deck.",
+    "image": ""
+  }
+}

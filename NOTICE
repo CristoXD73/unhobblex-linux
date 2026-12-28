@@ -1,0 +1,35 @@
+UnhobbleX-Linux Attribution & Notices
+=====================================
+
+UnhobbleX-Linux is a standalone Linux / SteamOS / Proton compatibility project
+built on top of the open-source MIT-licensed UnhobbleX project.
+
+Upstream Project
+----------------
+- villevu/UnhobbleX (v0.0.2, commit 7a838373bf45299affefcb4880268bedbca59bd9)
+  https://github.com/villevu/UnhobbleX
+  License: MIT (Copyright (c) 2026 UnhobbleX authors)
+
+Incorporated Upstream Pull Requests
+-----------------------------------
+- PR #53 by darknetcs:
+  "loader: hook Present behind GCC prologues (DXVK)" and
+  "loader: fall back to the shared vtable slot for Present"
+  (commits 910ce88, 88ef9f1 — fixes FPS counter & overlay under DXVK)
+- PR #60 by darknetcs:
+  "Live controls under Wine and Proton without settings"
+  (commit 4a87d1a — /run/user/<uid> fallback in loader/par_live.c and
+   Proton container discovery in tools/unhobblex_live.py)
+- PR #61 by darknetcs:
+  "Linux panel (tools/linux) on the live interface"
+  (commit 13d3c96 — native Linux installer, Steam/Proton/Heroic/Lutris
+   discovery, Mirror's Edge extras, Windows-compatible backups/rollback)
+
+Linux Cross-Build & Packaging Additions
+---------------------------------------
+- Minimal register-name clash fix (k1/k2 -> kk1/kk2) in loader/par_273_dyn.c
+  for clang-cl compatibility.
+- Reproducible Linux cross-build script (scripts/build-loader-linux.sh) using
+  clang-cl + lld-link + llvm-rc + xwin SDK.
+- Official v0.0.2 MSVC release verifier/fetcher, automated Wine/Proton test
+  harness, and SteamOS Decky Loader plugin (decky-plugin/).

@@ -1,0 +1,23 @@
+# Local runtimes & intermediate build files
+runtime/
+*.obj
+*.res
+*.lib
+*.exp
+*.pdb
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Decky plugin JS deps / compiled output
+decky-plugin/node_modules/
+decky-plugin/dist/
+
+# Logs & OS files
+*.log
+.DS_Store
